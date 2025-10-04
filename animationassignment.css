@@ -1,0 +1,47 @@
+#roadvehicles{
+    height : 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+#road{
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    
+}
+#cyclist{
+    height: 30%;
+    width: 60px;
+    position: absolute; 
+    margin-top: 350px;   
+    margin-left: 900px;
+    animation: moveLeft 10s linear infinite;
+    z-index: 2;
+}
+#car{
+height: 45% ;
+width: 300px;
+position: absolute;
+margin-top: 260px;
+animation: moveRight 5s linear infinite;
+z-index: 1;
+}
+@keyframes moveLeft {
+    0% {
+        left: 100%;       /* Starting position (off the screen to the right) */
+    }
+    100% {
+        left: -100%;     /* Ending position (off the screen to the left) */
+    }
+}
+@keyframes moveRight {
+    0% {
+        left: -100%;  /* starts outside the screen to the left */
+        
+    }
+    100% {
+        left: 100%;   /* ends outside the screen to the right */
+        
+    }
+}
